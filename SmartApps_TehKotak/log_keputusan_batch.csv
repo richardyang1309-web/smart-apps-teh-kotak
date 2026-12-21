@@ -1,0 +1,5 @@
+waktu_catat,batch_id,level_ensemble,level_hard_vote,level_aturan,keputusan_akhir,perlu_penilaian_ahli,keyakinan_ensemble,alasan_aturan,rekomendasi
+2026-12-21 18:32,NEW-A,Hijau,Hijau,Hijau,Hijau,Tidak,0.715,,"Normal, lanjut ke tahap berikutnya"
+2026-12-21 18:32,NEW-B,Merah,Merah,Merah,Merah,Tidak,0.917,C1 V3 C2,"Kapasitas proses tidak memadai, investigasi penyebab variasi dan kaji ulang setting proses"
+2026-12-21 18:32,NEW-C,Hijau,Hijau,Merah,Merah,Ya,0.385,V1 V2 T2,"Stop line pengisian, periksa mesin pengisi dan setting volume"
+2026-12-21 18:32,NEW-D,Merah,Merah,Merah,Merah,Tidak,0.96,M1 M2,"Re-kalibrasi gauge dan ulangi pengukuran, data batch belum dapat dipercaya"
